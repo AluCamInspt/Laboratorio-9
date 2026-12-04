@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="connection.driver_class">org.mariadb.jdbc.Driver</property>
+        <property name="connection.url">jdbc:mariadb://localhost:3306/Biblioteca_DB</property>
+        <property name="connection.username">root</property>
+        <!-- <property name="connection.password">tu_contraseña</property>
+            Solo si usuario tiene contraseña-->
+        <!-- Después ver si cambiar a 1 -->
+        <property name="connection.pool_size">3</property>
+        <property name="current_session_context_class">thread</property>
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">true</property>
+        <property name="hibernate.physical_naming_strategy">org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl</property>
+        <mapping class="com.mycompany.laboratorio9.datos.Libro"/>
+        <mapping class="com.mycompany.laboratorio9.datos.Socio"/>
+        <mapping class="com.mycompany.laboratorio9.datos.Ejemplar"/>
+        <mapping class="com.mycompany.laboratorio9.datos.Prestamo"/>
+
+    </session-factory>
+</hibernate-configuration>
